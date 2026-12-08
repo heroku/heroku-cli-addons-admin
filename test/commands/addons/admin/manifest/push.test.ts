@@ -37,10 +37,11 @@ describe('addons:admin:manifest:push', () => {
 
     const {stdout} = await runCommand(Cmd, [])
 
-    for (const key of Object.keys(manifest)) {
-      if (key !== 'api' && typeof manifest[key] === 'string') {
-        expect(stdout).toContain(manifest[key])
-      }
+    const stringValues = Object.keys(manifest)
+      .filter(key => key !== 'api' && typeof manifest[key] === 'string')
+      .map(key => manifest[key])
+    for (const value of stringValues) {
+      expect(stdout).toContain(value)
     }
   })
 
