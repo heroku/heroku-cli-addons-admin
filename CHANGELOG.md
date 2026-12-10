@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.0.5](https://github.com/heroku/heroku-cli-addons-admin/compare/plugin-addons-admin-v4.0.4...plugin-addons-admin-v4.0.5) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#270](https://github.com/heroku/heroku-cli-addons-admin/issues/270)) ([9c13779](https://github.com/heroku/heroku-cli-addons-admin/commit/9c13779ea5be3fc5b1d69e59c41415897f0a0522))
+* bump ws from 8.21.1 to 8.23.1 ([#271](https://github.com/heroku/heroku-cli-addons-admin/issues/271)) ([26242b1](https://github.com/heroku/heroku-cli-addons-admin/commit/26242b11ebc7b48d57c43ee0ffab0a0fca593452))
+* override minimatch and glob to patched majors (security) ([#273](https://github.com/heroku/heroku-cli-addons-admin/issues/273)) ([81dc88e](https://github.com/heroku/heroku-cli-addons-admin/commit/81dc88e8092ea5cecc8170fb2744fbd245e2f869))
+
 ## [4.0.4](https://github.com/heroku/heroku-cli-addons-admin/compare/plugin-addons-admin-v4.0.3...plugin-addons-admin-v4.0.4) (2026-11-09)
 
 
